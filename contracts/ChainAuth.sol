@@ -16,7 +16,7 @@ contract ChainAuth is ERC721URIStorage, Ownable {
     /**
      * @dev Mint a new authenticity certificate NFT.
      * @param recipient The address receiving the NFT.
-     * @param metadataURI A URI pointing to metadata (IPFS).
+     * @param metadataURI A URI pointing to metadata (Github URI).
      */
     function mintCertificate(
         address recipient,
