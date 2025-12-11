@@ -12,9 +12,9 @@
   ┌─────────────────────────────────┼──────────────────────────────────┐
   │                                 │                                  │
   ▼                                 ▼                                  ▼
-Smart Contract                 Database (Postgres)                  IPFS
-(Polygon Amoy)               Store item metadata &             Store JSON metadata
-Mint NFT, store owner        API logs                          Return URI for NFT
+Smart Contract                 Database                          Github Repo
+(Ethereum Sepolia)             Store item metadata               Store JSON metadata 
+Mint NFT, store owner          API logs                          Return URI for NFT
 
 
            ┌───────────────────────┐
