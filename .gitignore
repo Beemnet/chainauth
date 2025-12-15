@@ -60,3 +60,5 @@ ignition/deployments/chain-31337
 
 # reports
 /reports
+
+*/package-lock.json
